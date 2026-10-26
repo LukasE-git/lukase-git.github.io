@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wien bei Nacht</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&display=swap"rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+    <h1>
+        <a href="index.html">Lukas Edelmayer</a>
+    </h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="about.html">About</a>
+    </nav>
+    </div>
+
+</header>
+
+<main class="project-container">
+
+
+<div class="gallery">
+    <img src="images/20251118_005131210027.jpg" class="landscape" alt="">
+    <img src="images/20251031_005126550017.jpg" class="portrait" alt="">
+    <img src="images/20251203_005134510020.jpg" class="landscape" alt="">
+    <img src="images/20251203_005134510037.jpg" class="portrait" alt="">
+    <img src="images/20251124_005132510031.jpg" class="landscape" alt="">
+
+    
+</div>
+ <div class="project-header">
+    <h1>Wien bei Nacht</h1>
+    <p>Wien</p>
+</div>  
+
+</main>
+
+<script>
+document.addEventListener('contextmenu', e => {
+    e.preventDefault();
+});
+
+document.querySelectorAll('img').forEach(img => {
+    img.setAttribute('draggable', 'false');
+
+    img.addEventListener('dragstart', e => {
+        e.preventDefault();
+    });
+});
+</script>
+
+</body>
+</html>
